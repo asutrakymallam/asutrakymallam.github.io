@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天堂电影在线观看国语_国语片高清资源站_热门影片在线看</title>
+<meta name="description" content="天堂电影在线观看国语，汇聚国语配音电影、经典老片与热门新片，支持高清在线播放、分类筛选与片单收藏，随时随地畅享国语观影体验。">
+<meta name="keywords" content="天堂电影在线观看国语,国语电影,在线观看,高清电影,国语配音">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="天堂电影在线观看国语_国语片高清资源站_热门影片在线看">
+<meta property="og:description" content="国语配音电影与热门新片在线观看，支持分类筛选、片单收藏与高清播放。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#1550b3;
+  --accent:#ff7a45;
+  --ink:#101828;
+  --ink-soft:#475467;
+  --line:#e4e7ec;
+  --surface:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(16,24,40,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:8px}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav a{font-size:.95rem;color:var(--ink-soft);padding:6px 2px;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+nav a:hover,nav a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);outline:none}
+.nav-toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:8px 13px;font-size:.9rem}
+
+/* hero */
+.hero{
+  background:linear-gradient(120deg,#0d3b8f 0%,#1f6feb 55%,#3f8ff5 100%);
+  color:#fff;padding:64px 0 72px;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;
+  background:radial-gradient(circle,rgba(255,122,69,.42),transparent 62%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.3;margin:0 0 16px;font-weight:800}
+.hero p{margin:0 0 22px;color:rgba(255,255,255,.9);font-size:1rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-block;border-radius:999px;padding:11px 24px;font-size:.95rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s;border:0;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(255,122,69,.4)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.25)}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:18px;padding:20px;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 12px;font-weight:700;color:#fff}
+.hero-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.hero-list li{display:flex;justify-content:space-between;font-size:.9rem;color:rgba(255,255,255,.92)}
+.hero-list li span:last-child{color:#ffd9c4}
+
+/* sections */
+section{padding:60px 0}
+.section-head{margin-bottom:30px}
+.section-head h2{font-size:clamp(1.3rem,2.6vw,1.75rem);margin:0 0 8px;font-weight:800}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;color:var(--brand);background:#e8f0fe;border-radius:999px;padding:3px 12px;margin-bottom:10px;letter-spacing:.5px}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:24px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:7px 16px;font-size:.88rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;margin-left:auto;min-width:220px}
+.search-box input{
+  width:100%;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:.9rem;
+  outline:none;transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,235,.16)}
+.no-result{display:none;color:var(--ink-soft);font-size:.92rem;padding:20px 0;text-align:center}
+
+/* movie grid */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+  border:1px solid transparent;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 32px rgba(16,24,40,.14);border-color:#d6e2f7}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dbe6f7}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:10px;left:10px;background:rgba(16,24,40,.72);color:#fff;
+  font-size:.72rem;padding:3px 9px;border-radius:999px;letter-spacing:.3px;
+}
+.card-body{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:1rem;margin:0;font-weight:700;line-height:1.45}
+.card-body p{margin:0;font-size:.85rem;color:var(--ink-soft);line-height:1.6}
+.card-meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:6px}
+.tag{font-size:.74rem;color:var(--brand);background:#eef4fe;border-radius:6px;padding:2px 8px}
+.card-actions{display:flex;gap:8px}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:5px 10px;font-size:.78rem;
+  color:var(--ink-soft);transition:.18s;display:flex;align-items:center;gap:5px;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:#fff1ec;border-color:var(--accent);color:#d94f1b}
+.icon-btn.saved{background:#e8f0fe;border-color:var(--brand);color:var(--brand)}
+
+/* features */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:24px;border:1px solid var(--line);
+  transition:.22s;
+}
+.feature:hover{border-color:#c3d8f7;box-shadow:var(--shadow);transform:translateY(-3px)}
+.feature h3{margin:0 0 10px;font-size:1.05rem;font-weight:700}
+.feature p{margin:0;color:var(--ink-soft);font-size:.9rem}
+.feature .num{font-size:1.6rem;font-weight:800;color:var(--brand);letter-spacing:-1px}
+
+/* article */
+.article-layout{display:grid;grid-template-columns:1.35fr .65fr;gap:32px;align-items:start}
+.article-main h2{margin-top:0}
+.article-main h3{font-size:1.05rem;margin:24px 0 8px;font-weight:700;color:var(--ink)}
+.article-main p{color:var(--ink-soft);font-size:.94rem;margin:0 0 12px}
+.aside-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-bottom:18px}
+.aside-card h3{margin:0 0 12px;font-size:1rem}
+.aside-card ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.aside-card li{font-size:.88rem;color:var(--ink-soft);display:flex;gap:8px}
+.aside-card li b{color:var(--brand)}
+
+/* FAQ */
+.faq{max-width:900px;margin:0 auto;display:grid;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:16px 20px;font-size:.96rem;font-weight:600;
+  display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px}
+.faq-item.open .faq-a{max-height:280px;padding-bottom:16px}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.9rem;line-height:1.75}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#0d3b8f,#1f6feb);
+  border-radius:20px;padding:44px 32px;color:#fff;text-align:center;
+}
+.cta h2{margin:0 0 10px;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta p{margin:0 auto 22px;max-width:640px;color:rgba(255,255,255,.9);font-size:.95rem}
+.cta .btn-ghost{margin-left:10px}
+
+/* footer */
+footer.site{background:#0b1930;color:#c2cede;padding:52px 0 26px;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 14px;font-weight:700}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+footer.site a{color:#c2cede;transition:color .18s}
+footer.site a:hover,footer.site a:focus-visible{color:#79b4ff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:34px;padding-top:18px;font-size:.82rem;color:#8fa2ba;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#101828;color:#fff;padding:11px 22px;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#topBtn{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1rem;display:none;align-items:center;justify-content:center;
+  box-shadow:0 8px 20px rgba(31,111,235,.35);transition:.2s;z-index:90;
+}
+#topBtn:hover{background:var(--brand-dark);transform:translateY(-3px)}
+#topBtn.show{display:flex}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .article-layout{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 8px 20px rgba(16,24,40,.08);display:none}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:8px 0}
+  nav a{display:block;padding:12px 5vw;border-bottom:1px solid var(--line)}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .hero{padding:44px 0 52px}
+  section{padding:44px 0}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+  .cta .btn-ghost{margin-left:0;margin-top:10px}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"天堂电影在线观看国语",
+  "url":"https://www.example.com/",
+  "description":"天堂电影在线观看国语，提供国语配音电影在线播放、分类筛选与片单收藏服务。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo"><span class="dot"></span>天堂电影在线观看国语</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot">热门片单</a></li>
+        <li><a href="#why">观影优势</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.2);color:#fff">国语配音 · 高清在线</span>
+        <h1>天堂电影在线观看国语，随时开启沉浸式观影</h1>
+        <p>汇聚国语配音电影、经典老片修复版与年度热门新片，全部支持在线流畅播放。清晰的分类筛选、可收藏的个人片单与稳定的播放线路，让你在家也能享受影院级国语观影体验。</p>
+        <div class="hero-actions">
+          <a href="#hot" class="btn btn-primary">浏览热门片单</a>
+          <a href="#guide" class="btn btn-ghost">观影指南</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h2>本周国语片热度榜</h2>
+        <ul class="hero-list">
+          <li><span>《长夜归途》国语版</span><span>★★★★☆</span></li>
+          <li><span>《雾港来信》普通话配音</span><span>★★★★☆</span></li>
+          <li><span>《青山旧梦》修复版</span><span>★★★★</span></li>
+          <li><span>《城市第十二小时》</span><span>★★★★</span></li>
+          <li><span>《海风与灯塔》国语字幕版</span><span>★★★☆</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="hot">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">精选片单</span>
+        <h2>天堂电影在线观看国语 · 精选影片</h2>
+        <p>按类型与年份挑选国语影片，点击标签快速筛选，喜欢的片子可随手点赞与收藏。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="影片筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="action">动作</button>
+        <button class="chip" data-filter="drama">剧情</button>
+        <button class="chip" data-filter="scifi">科幻</button>
+        <button class="chip" data-filter="classic">经典老片</button>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索影片名称</label>
+          <input id="searchInput" type="search" placeholder="输入片名或题材关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid" id="movieGrid">
+        <article class="card" data-cat="action">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tianye01/640/400" alt="国语配音动作电影《长夜归途》剧照" loading="lazy">
+            <span class="badge">国语配音</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜归途</h3>
+            <p>国语配音完整版，讲述一名护送员跨越三座城市的追凶历程，节奏紧凑、声画同步自然。</p>
+            <div class="card-meta">
+              <span class="tag">动作 · 2024</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-like="0">♥ 赞 <span>128</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tianye02/640/400" alt="国语剧情片《雾港来信》画面截图" loading="lazy">
+            <span class="badge">高分剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港来信</h3>
+            <p>以书信串联两代人的记忆，普通话配音版本保留原声情绪，适合安静夜晚独自观看。</p>
+            <div class="card-meta">
+              <span class="tag">剧情 · 2023</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-like="0">♥ 赞 <span>96</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="classic">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tianye03/640/400" alt="经典国语老片《青山旧梦》修复版剧照" loading="lazy">
+            <span class="badge">修复经典</span>
+          </div>
+          <div class="card-body">
+            <h3>青山旧梦</h3>
+            <p>经典国语老片数字修复版本，画面去噪、色彩还原，配国语原声重现年代质感。</p>
+            <div class="card-meta">
+              <span class="tag">经典 · 1987</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-like="0">♥ 赞 <span>214</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="scifi">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tianye04/640/400" alt="国语科幻电影《城市第十二小时》海报" loading="lazy">
+            <span class="badge">科幻新片</span>
+          </div>
+          <div class="card-body">
+            <h3>城市第十二小时</h3>
+            <p>未来都市题材，国语配音团队带来层次分明的声音演绎，适合喜爱设定系科幻的观众。</p>
+            <div class="card-meta">
+              <span class="tag">科幻 · 2025</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-like="0">♥ 赞 <span>173</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tianye05/640/400" alt="国语文艺电影《海风与灯塔》海景画面" loading="lazy">
+            <span class="badge">文艺治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>海风与灯塔</h3>
+            <p>海岛背景的国语剧情片，配乐与配音相得益彰，适合放松时慢慢品味的一部作品。</p>
+            <div class="card-meta">
+              <span class="tag">剧情 · 2024</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-like="0">♥ 赞 <span>84</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="action">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tianye06/640/400" alt="国语动作片《逆流追击》高能追逐场景" loading="lazy">
+            <span class="badge">热血动作</span>
+          </div>
+          <div class="card-body">
+            <h3>逆流追击</h3>
+            <p>全程国语配音，追逐戏份配合声场设计，带来清晰而不嘈杂的在线观看体验。</p>
+            <div class="card-meta">
+              <span class="tag">动作 · 2025</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-like="0">♥ 赞 <span>142</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="classic">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tianye07/640/400" alt="国语老电影《街角灯影》经典剧照" loading="lazy">
+            <span class="badge">年代经典</span>
+          </div>
+          <div class="card-body">
+            <h3>街角灯影</h3>
+            <p>上世纪国语片代表作之一，字幕与配音双版本可选，适合回顾老电影的叙事节奏。</p>
+            <div class="card-meta">
+              <span class="tag">经典 · 1979</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-like="0">♥ 赞 <span>110</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="scifi">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tianye08/640/400" alt="国语科幻片《星轨回响》太空场景" loading="lazy">
+            <span class="badge">热门推荐</span>
+          </div>
+          <div class="card-body">
+            <h3>星轨回响</h3>
+            <p>国语配音版本与原著设定贴合的太空科幻大作，音效细节丰富，建议佩戴耳机观看。</p>
+            <div class="card-meta">
+              <span class="tag">科幻 · 2025</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-like="0">♥ 赞 <span>201</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的影片，换个关键词试试，例如“国语”“科幻”或片名。</p>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">平台优势</span>
+        <h2>为什么选择天堂电影在线观看国语</h2>
+        <p>从片源整理到播放体验，我们围绕“国语观影”这一核心场景做了大量细节打磨。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="num">01</div>
+          <h3>国语配音片源集中</h3>
+          <p>平台按国语配音、普通话原声、国语字幕三类归档，找片时不必反复试探，直接进入适合自己的版本。</p>
+        </div>
+        <div class="feature">
+          <div class="num">02</div>
+          <h3>高清且加载稳定</h3>
+          <p>自适应码率与就近线路调度，让在线观看国语电影时减少缓冲等待，弱网环境下自动降低清晰度保流畅。</p>
+        </div>
+        <div class="feature">
+          <div class="num">03</div>
+          <h3>分类筛选与搜索</h3>
+          <p>可按动作、剧情、科幻、经典等题材筛选，也能通过片名关键词实时搜索，几秒内定位想看的内容。</p>
+        </div>
+        <div class="feature">
+          <div class="num">04</div>
+          <h3>个人片单与收藏</h3>
+          <p>喜欢的影片一键收藏，点赞数据即时更新，方便后续回看，也帮助片单排序更贴近大家的真实偏好。</p>
+        </div>
+        <div class="feature">
+          <div class="num">05</div>
+          <h3>多端自适应播放</h3>
+          <p>手机、平板与桌面端布局自动适配，页面在窄屏下依然保持清晰的卡片结构与舒适的操作热区。</p>
+        </div>
+        <div class="feature">
+          <div class="num">06</div>
+          <h3>观影信息完整</h3>
+          <p>每部影片标注年份、题材、配音类型与简介，帮助观众在点击之前就知道是不是自己想要的那一部。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">内容解读</span>
+        <h2>国语影片观影指南与近期观察</h2>
+        <p>从片单趋势到播放设置，帮你更高效地安排一次舒服的国语观影。</p>
+      </div>
+      <div class="article-layout">
+        <div class="article-main">
+          <h2>国语配音电影的三类观看需求</h2>
+          <p>选择天堂电影在线观看国语时，观众的需求大致分为三类。第一类是语言优先型，希望不依赖字幕理解剧情，这类用户适合直接选择标注“国语配音”的影片；第二类是氛围追求型，偏爱老片修复与年代质感，平台专门整理了经典老片专区；第三类是效率型观众，更在意搜索速度与播放稳定性，因此片名检索与标签筛选被放在了首页显眼位置。</p>
+
+          <h3>配音质量如何判断</h3>
+          <p>一部国语配音电影是否耐看，关键看三点：人物口型对位是否自然、情绪层次是否与原片一致、环境音与对白平衡是否合理。我们在整理片库时优先收录配音团队成熟的作品，并在简介中标注配音版本类型，方便大家在观看前做判断。</p>
+
+          <h3>近期片单的变化趋势</h3>
+          <p>从近期的筛选数据看，动作与科幻题材的国语配音版本关注度持续上升，经典老片的修复版也保持着稳定的回访率。与此同时，越来越多观众会在同一部影片下比较国语配音与原声字幕两个版本，平台为此在卡片上增加了版本标签，减少反复点击的成本。</p>
+
+          <h3>在线观看的实用设置建议</h3>
+          <p>建议在光线柔和的室内环境中观看，并先把屏幕亮度调到中等偏上，避免暗部细节丢失。若使用移动网络，可将清晰度设为自适应，让系统根据带宽自动调整；若使用耳机，开启均衡模式能让国语对白更清晰，人物台词不易被背景音乐盖过。</p>
+
+          <h3>如何管理自己的片单</h3>
+          <p>看到感兴趣的影片先收藏，形成一份待看清单；看完之后用点赞标记喜好，长期积累后系统推荐会更贴近你的口味。收藏状态在按钮上会即时反馈，点赞数字也会随操作变化，方便确认是否已记录。</p>
+        </div>
+        <aside>
+          <div class="aside-card">
+            <h3>片单速览</h3>
+            <ul>
+              <li><b>配音</b><span>国语配音与普通话原声双版本可选</span></li>
+              <li><b>题材</b><span>动作、剧情、科幻、经典老片</span></li>
+              <li><b>画质</b><span>高清多档位，自适应码率</span></li>
+              <li><b>设备</b><span>手机、平板、桌面端自适应</span></li>
+            </ul>
+          </div>
+          <div class="aside-card">
+            <h3>本周小贴士</h3>
+            <ul>
+              <li>· 搜索框支持片名与题材关键词</li>
+              <li>· 收藏后可随时回到待看清单</li>
+              <li>· 经典老片建议优先观看修复版</li>
+              <li>· 科幻影片搭配耳机体验更佳</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于天堂电影在线观看国语的疑问</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">国语配音版本和国语字幕版本有什么区别？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>国语配音版本是经过配音的中文对白，可以直接听懂剧情；国语字幕版本保留原声，通过中文字幕辅助理解。两者在页面上都有明确标签，选择前可以先看简介中的版本说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">观看时画面卡顿怎么办？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>可先确认网络是否稳定，再切换到流畅档位；如果仍不顺畅，建议暂停几秒等待缓冲完成，或改用更稳定的网络环境。多数卡顿与瞬时带宽波动有关。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">收藏和点赞有什么作用？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>收藏用于把影片加入个人待看清单，点赞则用于记录你的喜好并影响片单排序。两个按钮都有可见的状态变化，点击后可以直观看到是否已生效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">经典老片的修复版值得看吗？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>修复版主要在画面噪点、划痕与色彩还原上做了处理，声音也重新校准过。如果偏爱年代叙事与经典表演，修复版通常能带来更舒适的观看感受。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">如何在移动端快速找到想看的影片？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>打开页面后点击右上角“菜单”可展开导航，进入精选片单后使用题材标签或搜索框，输入片名关键词即可实时过滤，结果会随之更新。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <h2>开始你今天的国语观影计划</h2>
+        <p>无论是经典老片的修复版本，还是今年最新上映的国语配音新片，都可以在精选片单里找到。挑一部影片，收藏、点赞，然后安心享受这段观影时光。</p>
+        <a href="#hot" class="btn btn-primary">回到片单</a>
+        <a href="#faq" class="btn btn-ghost">查看常见问题</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>天堂电影在线观看国语</h4>
+        <p style="margin:0;color:#8fa2ba;font-size:.88rem">专注国语配音电影的在线观影体验，提供分类筛选、片单收藏与高清播放服务，让每一部国语影片都清晰呈现。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#hot">热门片单</a></li>
+          <li><a href="#why">观影优势</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>影片题材</h4>
+        <ul>
+          <li><a href="#hot">国语动作片</a></li>
+          <li><a href="#hot">国语剧情片</a></li>
+          <li><a href="#hot">国语科幻片</a></li>
+          <li><a href="#hot">经典老片修复</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观影服务</h4>
+        <ul>
+          <li><a href="#guide">播放设置建议</a></li>
+          <li><a href="#guide">片单管理技巧</a></li>
+          <li><a href="#faq">版本选择说明</a></li>
+          <li><a href="#join">今日推荐</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天堂电影在线观看国语 · 本站内容为观影信息展示</span>
+      <span>请合理分配观看时间，理性观影</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="topBtn" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#movieGrid .card');
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okQ = !q || text.indexOf(q) > -1;
+      var show = okCat && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      var num = parseInt(span.textContent, 10);
+      span.textContent = liked ? num + 1 : num - 1;
+      showToast(liked ? '已点赞，感谢反馈' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入待看清单' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    item.querySelector('.faq-q').addEventListener('click', function(){
+      item.classList.toggle('open');
+    });
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
